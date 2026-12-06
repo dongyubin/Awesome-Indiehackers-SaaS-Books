@@ -36,6 +36,7 @@
 | 想做 AI 工具导航、产品目录、资源目录      | [DirEasy](https://superdir.focusapps.app?via=dong563) | 专门做 directory/discovery platform，内置目录站变现思路      |
 | 想做英文目录站并靠 SEO/收录/提交收费变现  | [Dirstarter](https://dirstarter.com?atp=wwkjs666)     | 专门为目录站设计，内置支付、SEO、AI 内容、博客和多语言       |
 | 想跟随国外独立开发者经典路线做通用 SaaS   | [ShipFast](https://shipfa.st/)                        | 通用 NextJS boilerplate，覆盖登录、支付、邮件、数据库、SEO、博客等 |
+| 想给本地小企业做静态官网                  | [Cachecool](https://cache.cool)                       | 选现成 HTML 模板，改文字、图片和链接即可发布到子域名或自有域名，支持每页 SEO、表单和静态缓存，免费起步，MIT 开源可自托管 |
 
 如果你完全不知道选哪个，可以这样判断：
 
