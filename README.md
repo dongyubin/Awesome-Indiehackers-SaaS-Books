@@ -16,6 +16,7 @@
 3.  [XiaomingX/ai-money-maker-handbook: ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.](https://github.com/XiaomingX/ai-money-maker-handbook)：AI 副业赚钱思路大全 各种 AI 工具做副业的玩法和案例
 5.  [mezod/awesome-indie: Resources for independent developers to make money](https://github.com/mezod/awesome-indie)：独立开发者变现资源合集 出海独立开发的经典入门参考
 6.  [1c7/chinese-independent-developer: 👩🏿‍💻👨🏾‍💻👩🏼‍💻👨🏽‍💻👩🏻‍💻中国独立开发者项目列表 -- 分享大家都在做什么](https://github.com/1c7/chinese-independent-developer)：中国独立开发者项目汇总 看看国内同行在做什么、怎么变现 选题没灵感的时候翻一翻
+7.  [IMBA Wallet (虚拟卡 / eSIM / 40% CPA / Agent MCP)](https://imbawallet.com/)：支持 USDT/TON/BTC 充值开立支持 Apple Pay / Google Pay / 3-D Secure 的虚拟 Visa/Mastercard 卡（可用于支付 ChatGPT/Claude/Cursor/AWS/海外广告）、150+ 国家旅行 eSIM、20,000+ 数字礼品卡，并开放 MIT 开源 [Agent MCP](https://github.com/IMBAwallet/agent-mcp) 与 [40% 终身分成 CPA 联盟](https://cpa.imbawallet.com/)。
 
 ## SaaS服务（个人快速建站）
 
