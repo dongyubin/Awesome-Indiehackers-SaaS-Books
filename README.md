@@ -256,3 +256,4 @@
 ## 教程指南
 
 - [独立开发者出海指南导航](https://www.wangdu.site/course/2074.html)：独立开发者手册，Decohack Wiki旨在指导构建互联网产品。涵盖全职开发所需耐心、灵感来源、支付方法、技术栈与工具、SEO优化、开源项目和推广。提供全球收款注册指南、海外公司注册、工具资源等。
+- [用品牌 AI 工作室跑通小额试用与第一笔订单](https://github.com/AceDataCloud/Docs/blob/main/zh-Hans/use-cases/branded-ai-business-guide.mdx)：免费中文图文实操，含 Studio 与 API 双站、礼品卡、有效订单结算和五个小规模业务场景。
